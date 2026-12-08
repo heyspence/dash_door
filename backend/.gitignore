@@ -1,0 +1,13 @@
+# Rails defaults (app root is backend/)
+.bundle
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+/config/master.key
+.byebug_history
+/public
+.DS_Store
